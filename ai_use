@@ -1,0 +1,5 @@
+# How I Used AI
+
+* **What I asked for:** I asked for help setting up a Google Colab notebook for the capstone, getting the Keras code blocks formatted to run, and sorting my real outputs into a results table.
+* **One thing I refused:** I refused to copy or use example MAE numbers from the instructions and instead ran every single cell myself in Colab to report my own actual outputs.
+* **One thing in this capstone I still cannot explain:** I still cannot fully explain the exact math behind how the Adam optimizer decides how much to adjust each individual weight across 300 epochs when the dataset only has 300 rows.
